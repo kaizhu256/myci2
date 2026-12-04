@@ -4,6 +4,10 @@
 - none
 
 # v2026.11.29
+- ci - Add shGithubPrFlow, a resumable pull-request and release flow, replacing shGithubPrCreate and shGithubPrCleanup.
+- jslint - Add computed property-name '{[aa]: bb}' and 'super' in methods.
+- jslint - Bugfix - Warn an arrow-function operand missing its parens.
+- ci - Publish on release published, skip npmjs on forks, trim token CR.
 - ci - Bump to node_version 24 to 26.
 
 # v2026.10.30
