@@ -3,6 +3,11 @@
 # Todo
 - none
 
+# v2026.12.30
+- jslint - Allow destructuring defaults on any target, arrow-function 'async () => await aa' and '() => import(aa)'.
+- jslint - Warn 'aa.hasOwnProperty(bb)', naming 'Object.hasOwn(aa, bb)'.
+- jslint - Warn '(aa?.[0]) = bb', 'new Aa?.()' and a '??' that never varies.
+
 # v2026.11.29
 - ci - Add shGithubPrFlow, a resumable pull-request and release flow, replacing shGithubPrCreate and shGithubPrCleanup.
 - jslint - Add computed property-name '{[aa]: bb}' and 'super' in methods.
