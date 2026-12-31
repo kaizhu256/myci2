@@ -7,6 +7,8 @@
 - jslint - Allow destructuring defaults on any target, arrow-function 'async () => await aa' and '() => import(aa)'.
 - jslint - Warn 'aa.hasOwnProperty(bb)', naming 'Object.hasOwn(aa, bb)'.
 - jslint - Warn '(aa?.[0]) = bb', 'new Aa?.()' and a '??' that never varies.
+- jslint - Update jslint.mjs, jslint_ci.sh to upstream 2026-12-31: lint every file given, fewer false warnings on regexp, template and multiline code.
+- ci - Fix coverage merge crash on zero-length ranges.
 
 # v2026.11.29
 - ci - Add shGithubPrFlow, a resumable pull-request and release flow, replacing shGithubPrCreate and shGithubPrCleanup.
